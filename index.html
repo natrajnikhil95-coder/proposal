@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>For Swagati ❤️</title>
+    <style>
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ffd6e0, #ff9a9e);
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            color: #2c2c2c;
+            padding: 0 15px;
+        }
+
+        #buttons {
+            margin-top: 30px;
+        }
+
+        button {
+            padding: 12px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            margin: 10px;
+        }
+
+        #yesBtn {
+            background-color: #ff4d6d;
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        #noBtn {
+            background-color: #555;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1 id="text">Swagati, will you marry me? 💍</h1>
+        <div id="buttons"><button id="yesBtn">Yes ❤️</button> <button id="noBtn">No 🙄</button></div>
+    </div>
+    <script>
+        const text = document.getElementById("text");
+        const yesBtn = document.getElementById("yesBtn");
+        const noBtn = document.getElementById("noBtn");
+        
+        let yesSize = 18;
+        let clickCount = 0;
+        
+        const messages = [
+          "Oh Mili Nayak, why are you not saying yes? 😒",
+          "Please na Mili Nayak 🥺",
+          "Please now meri jaan ❤️",
+          "Soch lo ache se 😭",
+          "Itna bhaav kyun kha rahi ho? 😢",
+          "Maan jao na please 🧎‍♂️",
+          "Last baar pooch raha hoon 😔",
+          "Dil todna achhi baat nahi hoti 💔"
+        ];
+        
+        noBtn.onclick = () => {
+          clickCount++;
+          yesSize += 8;
+          yesBtn.style.fontSize = yesSize + "px";
+          text.innerText = messages[clickCount % messages.length];
+        };
+        
+        yesBtn.onclick = () => {
+          window.location.href = "love.html";
+        };
+    </script>
+
+<div style="color: red">Word to HTML trial - please <a href="https://wordtohtml.net/site/payment">Go PRO</a> to get whole HTML.</div>
+</body>
+
+</html>
